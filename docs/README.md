@@ -15,4 +15,4 @@ Start at [../AGENTS.md](../AGENTS.md).
 | [decisions.md](decisions.md) | When something seems odd. Add to it when you decide something |
 | [fog-data.md](fog-data.md) | When you touch `web/fog.js` or say anything about fog cancellations |
 
-Package docs: [aws/README.md](../aws/README.md) (deploy, cost), [aws/DESIGN.md](../aws/DESIGN.md) (AWS contract), [aws/src/flow/README.md](../aws/src/flow/README.md), [aws/voice/README.md](../aws/voice/README.md).
+Package docs: [aws/README.md](../aws/README.md) (deploy, cost), [aws/DESIGN.md](../aws/DESIGN.md) (AWS contract), [aws/src/flow/README.md](../aws/src/flow/README.md), [aws/src/risk/README.md](../aws/src/risk/README.md) (Safar Kundli), [aws/voice/README.md](../aws/voice/README.md).

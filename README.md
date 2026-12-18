@@ -2,7 +2,7 @@
 
 A train is cancelled, a flight is grounded. We still get the whole group there.
 
-Nimantran is a guest book that knows how everyone is travelling. It warns the organiser when a journey is at risk. Today that means trains on the winter fog cancellation list; Safar Kundli, in progress, adds heavy rain, cyclones, snow, airline cancellations and waitlists. When something is cancelled, it finds who is stuck, plans another way there, and tracks who has confirmed. The example is a winter wedding.
+Nimantran is a guest book that knows how everyone is travelling. It warns the organiser when a journey is at risk. Safar Kundli scores each leg for fog, heavy rain, cyclones, snow, cold, airline cancellations, waitlists and news on the road. When something is cancelled, it finds who is stuck, plans another way there, and tracks who has confirmed. The example is a winter wedding.
 
 Working on this repo, person or agent: start at [AGENTS.md](AGENTS.md). The spec is [docs/PRD.md](docs/PRD.md), the work is in [tasks/](tasks/), and `npm run check` runs every test.
 
@@ -16,7 +16,8 @@ Working on this repo, person or agent: start at [AGENTS.md](AGENTS.md). The spec
 ## Code
 
 - `web/plan.js`: the travel rules (who gets which seat, who shares a car)
-- `web/fog.js`: the fog cancellation list and check, the first of Safar Kundli's hazard sources. See `docs/fog-data.md` for sources and limits.
+- `web/fog.js`: the fog cancellation list and check, one of Safar Kundli's hazard sources. See `docs/fog-data.md` for sources and limits.
+- `aws/src/risk/`: Safar Kundli. `score(leg, ctx)` and `GET /api/risk/demo`. See `aws/src/risk/README.md`.
 - `src/wedding.js`: the guest book and everything that can change it
 - `web/`: the site. `engine.js` runs the made-up wedding on the front page.
 
@@ -46,7 +47,7 @@ It's tested on a computer with stand-ins for AWS. It hasn't been deployed to a r
 - Calls to real phone numbers. Guests talk in the browser, and the calls on the front page are a preview.
 - Live ticket availability. The family enters seats by hand.
 
-Built with help from Claude Code. Fonts: Rozha One and Anek (SIL Open Font License).
+Built with help from Claude Code and Cursor Grok Build (Grok 4.7). Fonts: Rozha One and Anek (SIL Open Font License). Weather history: Open-Meteo Historical Weather API and NOAA Global Summary of the Month (station IN022021900). Alerts: GDACS, SACHET (NDMA) and the IMD CAP feed in the WMO Register of Alerting Authorities. Airline rates: the DGCA October 2026 domestic traffic report. Fog-list sources are in `docs/fog-data.md`.
 
 ## Checking the backend
 

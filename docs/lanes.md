@@ -43,7 +43,7 @@ Write these down in the lane's `README.md` (`aws/src/<lane>/README.md`) as soon 
 
 ### risk
 
-- `score(leg, { now })` returns `{ score: 0..100, band: 'low'|'medium'|'high', reasons: [string], sources: [{ name, url, checked }] }`. Every number in `reasons` has a source or is computed in the same module.
+- `score(leg, ctx)` returns `{ score: 0..100, band: 'low'|'medium'|'high', reasons: [string], sources: [{ name, url, checked }], top, findings }`. `ctx` includes `now`, and `alerts` or `news` when that feed was loaded (`[]` means it was checked and empty). `rankOptions(legs, ctx)` puts the safer leg first. Bars are in `aws/src/risk/levels.js`. Every number in `reasons` has a source or is one of those bars. See `aws/src/risk/README.md`.
 - News watch emits `news.match { eventId, guestIds, story: { headline, url, outlet, status: 'reported'|'confirmed' } }`. It stores only headline, link and our own one-line summary.
 
 ### maps

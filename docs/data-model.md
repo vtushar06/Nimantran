@@ -49,6 +49,15 @@ Proposed keys:
 
 Templates are files in `aws/src/templates/<name>.js` (wedding first, then `fest` or `meetup`), not table items, so switching a template needs no data change.
 
+## S3 (risk)
+
+The history bucket is private. `RiskScoreFn` reads it. `RiskPullFn` writes only the alert key. The load script writes the history keys, with `source-name`, `source-url` and `source-checked` on each object.
+
+| Key | Holds |
+| --- | --- |
+| `history/<tableId>.json` | One cited table: climate, NOAA monthly minimums, DGCA cancellation rates, or railway notices. The same files are bundled with the scorer and used when the object is not there yet. |
+| `alerts/latest.json` | The latest GDACS, SACHET and IMD CAP snapshot: `{ checked, alerts, errors }`. A failed pull does not replace it. |
+
 ## Rules
 
 - A guest's trip, location and room are readable by that guest and the hosts only.

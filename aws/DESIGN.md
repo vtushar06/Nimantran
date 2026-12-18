@@ -39,6 +39,14 @@ Extra guest routes (Bearer guest token):
 - `POST /api/g/:id/voice` -> `{ ticket }|{ ticket: null }`, see Voice. Null when env `VOICE_SECRET_ARN` is unset.
 `GET /api/health` also returns `{ aws: true, voice: boolean }`. The frontend uses `voice` to show live calls only when they are on.
 
+Safar Kundli (`aws/src/risk/`, agent RISK) is a separate Lambda, `RiskScoreFn`, on the same HTTP API:
+
+- `GET /api/risk/demo` -> fictional routes ranked safest first. `note` says which feeds are simulated.
+- `POST /api/risk/score` `{ leg, now?, alerts?, news? }` -> `{ score, band, reasons, sources, top, findings }`.
+- `POST /api/risk/rank` `{ options, now?, alerts?, news? }` -> `{ ranked }`, at most 20 legs.
+
+`RiskPullFn` writes `alerts/latest.json` in the history bucket. Env `RISK_HISTORY_BUCKET`. The response drops any phone or other extra field on the leg. Contract: `aws/src/risk/README.md`.
+
 ## Outreach flow (`aws/src/flow/`, agent FLOW)
 Outreach states: `queued`, `preparing`, `ready` (voice note made, waiting for the guest), `confirmed`, `help`, `noreply` (timed out: the family should ring them), `failed` (gave up after retries: the family should ring them). Final: confirmed, help, noreply, failed.
 - `start.js` `StartFn`: stream events for new `OUT#` items. Execution name = `<weddingId>-<replanId>`, so a repeat is harmless. Writes `queued` items.

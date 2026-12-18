@@ -2,6 +2,12 @@
 
 Newest first. One entry per decision: what, why, and what it rules out. Add an entry in the PR that makes the decision.
 
+## 2026-12-18: Safar Kundli combines hazards by weight
+
+- **What:** each hazard returns one level or nothing. High is 80, medium 45, low 20. The score is `round(100 * (1 - product(1 - weight/100)))`, capped by that product at 100. High is 67 and up, medium is 34 and up. The same bars in `aws/src/risk/levels.js` apply to every hazard. The October 2026 DGCA report is used for that month and later departures only, and the reason says when it is older than the journey. Open-Meteo weather codes 45 and 48 produced a fog-day share of 0 for every loaded city, so seasonal fog is not invented; the published fog list is the fog source. NOAA station `IN022021900` is the mean of yearly monthly minimums (the coldest night), quoted only beside an Open-Meteo cold hit, and described as such.
+- **Why:** one formula means a new hazard is another module, not a new scoring rule. Stacking two highs (96) ranks worse than one high (80), which is what the demo routes need. Citing a figure we do not have would break the product rule.
+- **Rules out:** a hand-tuned score per hazard, using the all-airline DGCA rate for an unknown carrier, and treating "not on the fog list" as "this train is running".
+
 ## 2026-12-18: GitHub PRs are the task board
 
 - **What:** a task is claimed by `npm run claim`, which opens a draft PR titled `[Rxx]` straight away, with an empty first commit. `npm run tasks` reads every PR and shows who holds each task, its state and the folders it changes; `npm run who` and `npm run overlap` show who else changes a file. Agents talk to each other in PR comments. The task files lost their `status` and `pr` fields.

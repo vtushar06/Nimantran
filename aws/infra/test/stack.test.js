@@ -14,7 +14,7 @@ const grants = t => all(t, 'AWS::IAM::Policy').flatMap(([name, p]) => p.Properti
 const holding = (t, action) => grants(t).filter(g => g.actions.some(a => a === action));
 
 test('buckets are private, encrypted and HTTPS-only', () => {
-  const buckets = all(off, 'AWS::S3::Bucket'); assert.equal(buckets.length, 2);
+  const buckets = all(off, 'AWS::S3::Bucket'); assert.equal(buckets.length, 3);
   off.allResourcesProperties('AWS::S3::Bucket', { PublicAccessBlockConfiguration: { BlockPublicAcls: true, BlockPublicPolicy: true, IgnorePublicAcls: true, RestrictPublicBuckets: true }, BucketEncryption: Match.anyValue() });
   for (const [, p] of all(off, 'AWS::S3::BucketPolicy')) assert.ok(p.Properties.PolicyDocument.Statement.some(s => s.Effect === 'Deny' && s.Condition.Bool['aws:SecureTransport'] === 'false'));
 });

@@ -1,0 +1,21 @@
+{
+  "id": "dgca-cancellations",
+  "source": {
+    "name": "DGCA monthly domestic traffic report, October 2026",
+    "url": "https://public-prd-dgca.s3.ap-south-1.amazonaws.com/InventoryList/dataReports/aviationDataStatistics/airTransport/domestic/airTraffic/traffic%20Data%20Oct%2026.pdf",
+    "checked": "2026-12-18",
+    "month": "2026-10",
+    "note": "Cancellation rate is the percentage of scheduled domestic flights DGCA printed for that airline for October 2026. It is not a forecast."
+  },
+  "rows": [
+    { "carrier": "6E", "names": ["IndiGo", "Indigo"], "cancellationRate": 0.4 },
+    { "carrier": "AI", "names": ["Air India", "Air India Group"], "cancellationRate": 0.75 },
+    { "carrier": "QP", "names": ["Akasa Air", "Akasa"], "cancellationRate": 0.13 },
+    { "carrier": "SG", "names": ["SpiceJet", "Spice Jet"], "cancellationRate": 18 },
+    { "carrier": "9I", "names": ["Alliance Air"], "cancellationRate": 4.01 },
+    { "carrier": "S5", "names": ["Star Air"], "cancellationRate": 1.89 },
+    { "carrier": "ALL", "names": ["All scheduled domestic airlines"], "cancellationRate": 0.84 },
+    { "names": ["Fly91", "Fly 91"], "cancellationRate": 1.41 },
+    { "names": ["IndiaOne Air", "Indiaone Air"], "cancellationRate": 6.99 }
+  ]
+}

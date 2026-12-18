@@ -1,0 +1,1782 @@
+{
+  "id": "open-meteo-climate",
+  "source": {
+    "name": "Open-Meteo Historical Weather API",
+    "url": "https://open-meteo.com/en/docs/historical-weather-api",
+    "checked": "2026-12-18",
+    "range": "2015-01-01/2024-12-31",
+    "variables": [
+      "weather_code",
+      "precipitation_sum",
+      "snowfall_sum",
+      "temperature_2m_min"
+    ],
+    "query": "https://archive-api.open-meteo.com/v1/archive?latitude={lat}&longitude={lon}&start_date=2015-01-01&end_date=2024-12-31&daily=weather_code,precipitation_sum,snowfall_sum,temperature_2m_min&timezone=Asia/Kolkata"
+  },
+  "rows": [
+    {
+      "place": "Delhi",
+      "aliases": [
+        "New Delhi",
+        "Delhi NCR"
+      ],
+      "lat": 28.576448,
+      "lon": 77.18678,
+      "month": 1,
+      "days": 310,
+      "fogDayShare": 0.0,
+      "meanDailyPrecipMm": 1.1,
+      "meanDailySnowMm": 0.0,
+      "meanTminC": 8.0
+    },
+    {
+      "place": "Delhi",
+      "aliases": [
+        "New Delhi",
+        "Delhi NCR"
+      ],
+      "lat": 28.576448,
+      "lon": 77.18678,
+      "month": 2,
+      "days": 283,
+      "fogDayShare": 0.0,
+      "meanDailyPrecipMm": 0.8,
+      "meanDailySnowMm": 0.0,
+      "meanTminC": 11.2
+    },
+    {
+      "place": "Delhi",
+      "aliases": [
+        "New Delhi",
+        "Delhi NCR"
+      ],
+      "lat": 28.576448,
+      "lon": 77.18678,
+      "month": 3,
+      "days": 310,
+      "fogDayShare": 0.0,
+      "meanDailyPrecipMm": 1.1,
+      "meanDailySnowMm": 0.0,
+      "meanTminC": 16.0
+    },
+    {
+      "place": "Delhi",
+      "aliases": [
+        "New Delhi",
+        "Delhi NCR"
+      ],
+      "lat": 28.576448,
+      "lon": 77.18678,
+      "month": 4,
+      "days": 300,
+      "fogDayShare": 0.0,
+      "meanDailyPrecipMm": 0.4,
+      "meanDailySnowMm": 0.0,
+      "meanTminC": 21.7
+    },
+    {
+      "place": "Delhi",
+      "aliases": [
+        "New Delhi",
+        "Delhi NCR"
+      ],
+      "lat": 28.576448,
+      "lon": 77.18678,
+      "month": 5,
+      "days": 310,
+      "fogDayShare": 0.0,
+      "meanDailyPrecipMm": 1.1,
+      "meanDailySnowMm": 0.0,
+      "meanTminC": 25.4
+    },
+    {
+      "place": "Delhi",
+      "aliases": [
+        "New Delhi",
+        "Delhi NCR"
+      ],
+      "lat": 28.576448,
+      "lon": 77.18678,
+      "month": 6,
+      "days": 300,
+      "fogDayShare": 0.0,
+      "meanDailyPrecipMm": 2.1,
+      "meanDailySnowMm": 0.0,
+      "meanTminC": 27.8
+    },
+    {
+      "place": "Delhi",
+      "aliases": [
+        "New Delhi",
+        "Delhi NCR"
+      ],
+      "lat": 28.576448,
+      "lon": 77.18678,
+      "month": 7,
+      "days": 310,
+      "fogDayShare": 0.0,
+      "meanDailyPrecipMm": 8.0,
+      "meanDailySnowMm": 0.0,
+      "meanTminC": 26.7
+    },
+    {
+      "place": "Delhi",
+      "aliases": [
+        "New Delhi",
+        "Delhi NCR"
+      ],
+      "lat": 28.576448,
+      "lon": 77.18678,
+      "month": 8,
+      "days": 310,
+      "fogDayShare": 0.0,
+      "meanDailyPrecipMm": 5.4,
+      "meanDailySnowMm": 0.0,
+      "meanTminC": 26.2
+    },
+    {
+      "place": "Delhi",
+      "aliases": [
+        "New Delhi",
+        "Delhi NCR"
+      ],
+      "lat": 28.576448,
+      "lon": 77.18678,
+      "month": 9,
+      "days": 300,
+      "fogDayShare": 0.0,
+      "meanDailyPrecipMm": 4.0,
+      "meanDailySnowMm": 0.0,
+      "meanTminC": 24.8
+    },
+    {
+      "place": "Delhi",
+      "aliases": [
+        "New Delhi",
+        "Delhi NCR"
+      ],
+      "lat": 28.576448,
+      "lon": 77.18678,
+      "month": 10,
+      "days": 310,
+      "fogDayShare": 0.0,
+      "meanDailyPrecipMm": 0.6,
+      "meanDailySnowMm": 0.0,
+      "meanTminC": 20.0
+    },
+    {
+      "place": "Delhi",
+      "aliases": [
+        "New Delhi",
+        "Delhi NCR"
+      ],
+      "lat": 28.576448,
+      "lon": 77.18678,
+      "month": 11,
+      "days": 300,
+      "fogDayShare": 0.0,
+      "meanDailyPrecipMm": 0.2,
+      "meanDailySnowMm": 0.0,
+      "meanTminC": 14.8
+    },
+    {
+      "place": "Delhi",
+      "aliases": [
+        "New Delhi",
+        "Delhi NCR"
+      ],
+      "lat": 28.576448,
+      "lon": 77.18678,
+      "month": 12,
+      "days": 310,
+      "fogDayShare": 0.0,
+      "meanDailyPrecipMm": 0.2,
+      "meanDailySnowMm": 0.0,
+      "meanTminC": 9.6
+    },
+    {
+      "place": "Patna",
+      "aliases": [
+        "Patna Junction"
+      ],
+      "lat": 25.6239,
+      "lon": 85.108696,
+      "month": 1,
+      "days": 310,
+      "fogDayShare": 0.0,
+      "meanDailyPrecipMm": 0.3,
+      "meanDailySnowMm": 0.0,
+      "meanTminC": 10.9
+    },
+    {
+      "place": "Patna",
+      "aliases": [
+        "Patna Junction"
+      ],
+      "lat": 25.6239,
+      "lon": 85.108696,
+      "month": 2,
+      "days": 283,
+      "fogDayShare": 0.0,
+      "meanDailyPrecipMm": 0.4,
+      "meanDailySnowMm": 0.0,
+      "meanTminC": 13.7
+    },
+    {
+      "place": "Patna",
+      "aliases": [
+        "Patna Junction"
+      ],
+      "lat": 25.6239,
+      "lon": 85.108696,
+      "month": 3,
+      "days": 310,
+      "fogDayShare": 0.0,
+      "meanDailyPrecipMm": 0.5,
+      "meanDailySnowMm": 0.0,
+      "meanTminC": 18.7
+    },
+    {
+      "place": "Patna",
+      "aliases": [
+        "Patna Junction"
+      ],
+      "lat": 25.6239,
+      "lon": 85.108696,
+      "month": 4,
+      "days": 300,
+      "fogDayShare": 0.0,
+      "meanDailyPrecipMm": 0.4,
+      "meanDailySnowMm": 0.0,
+      "meanTminC": 23.6
+    },
+    {
+      "place": "Patna",
+      "aliases": [
+        "Patna Junction"
+      ],
+      "lat": 25.6239,
+      "lon": 85.108696,
+      "month": 5,
+      "days": 310,
+      "fogDayShare": 0.0,
+      "meanDailyPrecipMm": 1.5,
+      "meanDailySnowMm": 0.0,
+      "meanTminC": 25.8
+    },
+    {
+      "place": "Patna",
+      "aliases": [
+        "Patna Junction"
+      ],
+      "lat": 25.6239,
+      "lon": 85.108696,
+      "month": 6,
+      "days": 300,
+      "fogDayShare": 0.0,
+      "meanDailyPrecipMm": 5.9,
+      "meanDailySnowMm": 0.0,
+      "meanTminC": 27.6
+    },
+    {
+      "place": "Patna",
+      "aliases": [
+        "Patna Junction"
+      ],
+      "lat": 25.6239,
+      "lon": 85.108696,
+      "month": 7,
+      "days": 310,
+      "fogDayShare": 0.0,
+      "meanDailyPrecipMm": 10.6,
+      "meanDailySnowMm": 0.0,
+      "meanTminC": 26.8
+    },
+    {
+      "place": "Patna",
+      "aliases": [
+        "Patna Junction"
+      ],
+      "lat": 25.6239,
+      "lon": 85.108696,
+      "month": 8,
+      "days": 310,
+      "fogDayShare": 0.0,
+      "meanDailyPrecipMm": 8.7,
+      "meanDailySnowMm": 0.0,
+      "meanTminC": 26.5
+    },
+    {
+      "place": "Patna",
+      "aliases": [
+        "Patna Junction"
+      ],
+      "lat": 25.6239,
+      "lon": 85.108696,
+      "month": 9,
+      "days": 300,
+      "fogDayShare": 0.0,
+      "meanDailyPrecipMm": 8.8,
+      "meanDailySnowMm": 0.0,
+      "meanTminC": 25.9
+    },
+    {
+      "place": "Patna",
+      "aliases": [
+        "Patna Junction"
+      ],
+      "lat": 25.6239,
+      "lon": 85.108696,
+      "month": 10,
+      "days": 310,
+      "fogDayShare": 0.0,
+      "meanDailyPrecipMm": 2.1,
+      "meanDailySnowMm": 0.0,
+      "meanTminC": 22.8
+    },
+    {
+      "place": "Patna",
+      "aliases": [
+        "Patna Junction"
+      ],
+      "lat": 25.6239,
+      "lon": 85.108696,
+      "month": 11,
+      "days": 300,
+      "fogDayShare": 0.0,
+      "meanDailyPrecipMm": 0.0,
+      "meanDailySnowMm": 0.0,
+      "meanTminC": 17.5
+    },
+    {
+      "place": "Patna",
+      "aliases": [
+        "Patna Junction"
+      ],
+      "lat": 25.6239,
+      "lon": 85.108696,
+      "month": 12,
+      "days": 310,
+      "fogDayShare": 0.0,
+      "meanDailyPrecipMm": 0.3,
+      "meanDailySnowMm": 0.0,
+      "meanTminC": 12.9
+    },
+    {
+      "place": "Kolkata",
+      "aliases": [
+        "Calcutta"
+      ],
+      "lat": 22.601053,
+      "lon": 88.31776,
+      "month": 1,
+      "days": 310,
+      "fogDayShare": 0.0,
+      "meanDailyPrecipMm": 0.5,
+      "meanDailySnowMm": 0.0,
+      "meanTminC": 13.4
+    },
+    {
+      "place": "Kolkata",
+      "aliases": [
+        "Calcutta"
+      ],
+      "lat": 22.601053,
+      "lon": 88.31776,
+      "month": 2,
+      "days": 283,
+      "fogDayShare": 0.0,
+      "meanDailyPrecipMm": 0.9,
+      "meanDailySnowMm": 0.0,
+      "meanTminC": 17.0
+    },
+    {
+      "place": "Kolkata",
+      "aliases": [
+        "Calcutta"
+      ],
+      "lat": 22.601053,
+      "lon": 88.31776,
+      "month": 3,
+      "days": 310,
+      "fogDayShare": 0.0,
+      "meanDailyPrecipMm": 1.3,
+      "meanDailySnowMm": 0.0,
+      "meanTminC": 21.3
+    },
+    {
+      "place": "Kolkata",
+      "aliases": [
+        "Calcutta"
+      ],
+      "lat": 22.601053,
+      "lon": 88.31776,
+      "month": 4,
+      "days": 300,
+      "fogDayShare": 0.0,
+      "meanDailyPrecipMm": 2.6,
+      "meanDailySnowMm": 0.0,
+      "meanTminC": 25.2
+    },
+    {
+      "place": "Kolkata",
+      "aliases": [
+        "Calcutta"
+      ],
+      "lat": 22.601053,
+      "lon": 88.31776,
+      "month": 5,
+      "days": 310,
+      "fogDayShare": 0.0,
+      "meanDailyPrecipMm": 4.8,
+      "meanDailySnowMm": 0.0,
+      "meanTminC": 26.5
+    },
+    {
+      "place": "Kolkata",
+      "aliases": [
+        "Calcutta"
+      ],
+      "lat": 22.601053,
+      "lon": 88.31776,
+      "month": 6,
+      "days": 300,
+      "fogDayShare": 0.0,
+      "meanDailyPrecipMm": 8.1,
+      "meanDailySnowMm": 0.0,
+      "meanTminC": 27.2
+    },
+    {
+      "place": "Kolkata",
+      "aliases": [
+        "Calcutta"
+      ],
+      "lat": 22.601053,
+      "lon": 88.31776,
+      "month": 7,
+      "days": 310,
+      "fogDayShare": 0.0,
+      "meanDailyPrecipMm": 12.9,
+      "meanDailySnowMm": 0.0,
+      "meanTminC": 26.3
+    },
+    {
+      "place": "Kolkata",
+      "aliases": [
+        "Calcutta"
+      ],
+      "lat": 22.601053,
+      "lon": 88.31776,
+      "month": 8,
+      "days": 310,
+      "fogDayShare": 0.0,
+      "meanDailyPrecipMm": 12.5,
+      "meanDailySnowMm": 0.0,
+      "meanTminC": 26.0
+    },
+    {
+      "place": "Kolkata",
+      "aliases": [
+        "Calcutta"
+      ],
+      "lat": 22.601053,
+      "lon": 88.31776,
+      "month": 9,
+      "days": 300,
+      "fogDayShare": 0.0,
+      "meanDailyPrecipMm": 10.0,
+      "meanDailySnowMm": 0.0,
+      "meanTminC": 25.8
+    },
+    {
+      "place": "Kolkata",
+      "aliases": [
+        "Calcutta"
+      ],
+      "lat": 22.601053,
+      "lon": 88.31776,
+      "month": 10,
+      "days": 310,
+      "fogDayShare": 0.0,
+      "meanDailyPrecipMm": 5.9,
+      "meanDailySnowMm": 0.0,
+      "meanTminC": 23.7
+    },
+    {
+      "place": "Kolkata",
+      "aliases": [
+        "Calcutta"
+      ],
+      "lat": 22.601053,
+      "lon": 88.31776,
+      "month": 11,
+      "days": 300,
+      "fogDayShare": 0.0,
+      "meanDailyPrecipMm": 1.1,
+      "meanDailySnowMm": 0.0,
+      "meanTminC": 19.0
+    },
+    {
+      "place": "Kolkata",
+      "aliases": [
+        "Calcutta"
+      ],
+      "lat": 22.601053,
+      "lon": 88.31776,
+      "month": 12,
+      "days": 310,
+      "fogDayShare": 0.0,
+      "meanDailyPrecipMm": 0.9,
+      "meanDailySnowMm": 0.0,
+      "meanTminC": 15.2
+    },
+    {
+      "place": "Mumbai",
+      "aliases": [
+        "Bombay"
+      ],
+      "lat": 19.086115,
+      "lon": 72.85291,
+      "month": 1,
+      "days": 310,
+      "fogDayShare": 0.0,
+      "meanDailyPrecipMm": 0.0,
+      "meanDailySnowMm": 0.0,
+      "meanTminC": 18.7
+    },
+    {
+      "place": "Mumbai",
+      "aliases": [
+        "Bombay"
+      ],
+      "lat": 19.086115,
+      "lon": 72.85291,
+      "month": 2,
+      "days": 283,
+      "fogDayShare": 0.0,
+      "meanDailyPrecipMm": 0.0,
+      "meanDailySnowMm": 0.0,
+      "meanTminC": 19.8
+    },
+    {
+      "place": "Mumbai",
+      "aliases": [
+        "Bombay"
+      ],
+      "lat": 19.086115,
+      "lon": 72.85291,
+      "month": 3,
+      "days": 310,
+      "fogDayShare": 0.0,
+      "meanDailyPrecipMm": 0.1,
+      "meanDailySnowMm": 0.0,
+      "meanTminC": 22.3
+    },
+    {
+      "place": "Mumbai",
+      "aliases": [
+        "Bombay"
+      ],
+      "lat": 19.086115,
+      "lon": 72.85291,
+      "month": 4,
+      "days": 300,
+      "fogDayShare": 0.0,
+      "meanDailyPrecipMm": 0.0,
+      "meanDailySnowMm": 0.0,
+      "meanTminC": 24.7
+    },
+    {
+      "place": "Mumbai",
+      "aliases": [
+        "Bombay"
+      ],
+      "lat": 19.086115,
+      "lon": 72.85291,
+      "month": 5,
+      "days": 310,
+      "fogDayShare": 0.0,
+      "meanDailyPrecipMm": 1.1,
+      "meanDailySnowMm": 0.0,
+      "meanTminC": 27.1
+    },
+    {
+      "place": "Mumbai",
+      "aliases": [
+        "Bombay"
+      ],
+      "lat": 19.086115,
+      "lon": 72.85291,
+      "month": 6,
+      "days": 300,
+      "fogDayShare": 0.0,
+      "meanDailyPrecipMm": 14.9,
+      "meanDailySnowMm": 0.0,
+      "meanTminC": 26.6
+    },
+    {
+      "place": "Mumbai",
+      "aliases": [
+        "Bombay"
+      ],
+      "lat": 19.086115,
+      "lon": 72.85291,
+      "month": 7,
+      "days": 310,
+      "fogDayShare": 0.0,
+      "meanDailyPrecipMm": 25.2,
+      "meanDailySnowMm": 0.0,
+      "meanTminC": 25.7
+    },
+    {
+      "place": "Mumbai",
+      "aliases": [
+        "Bombay"
+      ],
+      "lat": 19.086115,
+      "lon": 72.85291,
+      "month": 8,
+      "days": 310,
+      "fogDayShare": 0.0,
+      "meanDailyPrecipMm": 14.1,
+      "meanDailySnowMm": 0.0,
+      "meanTminC": 25.4
+    },
+    {
+      "place": "Mumbai",
+      "aliases": [
+        "Bombay"
+      ],
+      "lat": 19.086115,
+      "lon": 72.85291,
+      "month": 9,
+      "days": 300,
+      "fogDayShare": 0.0,
+      "meanDailyPrecipMm": 14.4,
+      "meanDailySnowMm": 0.0,
+      "meanTminC": 25.2
+    },
+    {
+      "place": "Mumbai",
+      "aliases": [
+        "Bombay"
+      ],
+      "lat": 19.086115,
+      "lon": 72.85291,
+      "month": 10,
+      "days": 310,
+      "fogDayShare": 0.0,
+      "meanDailyPrecipMm": 3.4,
+      "meanDailySnowMm": 0.0,
+      "meanTminC": 24.6
+    },
+    {
+      "place": "Mumbai",
+      "aliases": [
+        "Bombay"
+      ],
+      "lat": 19.086115,
+      "lon": 72.85291,
+      "month": 11,
+      "days": 300,
+      "fogDayShare": 0.0,
+      "meanDailyPrecipMm": 0.2,
+      "meanDailySnowMm": 0.0,
+      "meanTminC": 22.5
+    },
+    {
+      "place": "Mumbai",
+      "aliases": [
+        "Bombay"
+      ],
+      "lat": 19.086115,
+      "lon": 72.85291,
+      "month": 12,
+      "days": 310,
+      "fogDayShare": 0.0,
+      "meanDailyPrecipMm": 0.5,
+      "meanDailySnowMm": 0.0,
+      "meanTminC": 20.6
+    },
+    {
+      "place": "Chennai",
+      "aliases": [
+        "Madras"
+      ],
+      "lat": 13.110721,
+      "lon": 80.2459,
+      "month": 1,
+      "days": 310,
+      "fogDayShare": 0.0,
+      "meanDailyPrecipMm": 0.9,
+      "meanDailySnowMm": 0.0,
+      "meanTminC": 21.9
+    },
+    {
+      "place": "Chennai",
+      "aliases": [
+        "Madras"
+      ],
+      "lat": 13.110721,
+      "lon": 80.2459,
+      "month": 2,
+      "days": 283,
+      "fogDayShare": 0.0,
+      "meanDailyPrecipMm": 0.2,
+      "meanDailySnowMm": 0.0,
+      "meanTminC": 22.0
+    },
+    {
+      "place": "Chennai",
+      "aliases": [
+        "Madras"
+      ],
+      "lat": 13.110721,
+      "lon": 80.2459,
+      "month": 3,
+      "days": 310,
+      "fogDayShare": 0.0,
+      "meanDailyPrecipMm": 0.3,
+      "meanDailySnowMm": 0.0,
+      "meanTminC": 24.1
+    },
+    {
+      "place": "Chennai",
+      "aliases": [
+        "Madras"
+      ],
+      "lat": 13.110721,
+      "lon": 80.2459,
+      "month": 4,
+      "days": 300,
+      "fogDayShare": 0.0,
+      "meanDailyPrecipMm": 0.4,
+      "meanDailySnowMm": 0.0,
+      "meanTminC": 26.5
+    },
+    {
+      "place": "Chennai",
+      "aliases": [
+        "Madras"
+      ],
+      "lat": 13.110721,
+      "lon": 80.2459,
+      "month": 5,
+      "days": 310,
+      "fogDayShare": 0.0,
+      "meanDailyPrecipMm": 2.6,
+      "meanDailySnowMm": 0.0,
+      "meanTminC": 27.8
+    },
+    {
+      "place": "Chennai",
+      "aliases": [
+        "Madras"
+      ],
+      "lat": 13.110721,
+      "lon": 80.2459,
+      "month": 6,
+      "days": 300,
+      "fogDayShare": 0.0,
+      "meanDailyPrecipMm": 2.3,
+      "meanDailySnowMm": 0.0,
+      "meanTminC": 27.7
+    },
+    {
+      "place": "Chennai",
+      "aliases": [
+        "Madras"
+      ],
+      "lat": 13.110721,
+      "lon": 80.2459,
+      "month": 7,
+      "days": 310,
+      "fogDayShare": 0.0,
+      "meanDailyPrecipMm": 3.6,
+      "meanDailySnowMm": 0.0,
+      "meanTminC": 26.7
+    },
+    {
+      "place": "Chennai",
+      "aliases": [
+        "Madras"
+      ],
+      "lat": 13.110721,
+      "lon": 80.2459,
+      "month": 8,
+      "days": 310,
+      "fogDayShare": 0.0,
+      "meanDailyPrecipMm": 4.3,
+      "meanDailySnowMm": 0.0,
+      "meanTminC": 26.2
+    },
+    {
+      "place": "Chennai",
+      "aliases": [
+        "Madras"
+      ],
+      "lat": 13.110721,
+      "lon": 80.2459,
+      "month": 9,
+      "days": 300,
+      "fogDayShare": 0.0,
+      "meanDailyPrecipMm": 4.8,
+      "meanDailySnowMm": 0.0,
+      "meanTminC": 25.9
+    },
+    {
+      "place": "Chennai",
+      "aliases": [
+        "Madras"
+      ],
+      "lat": 13.110721,
+      "lon": 80.2459,
+      "month": 10,
+      "days": 310,
+      "fogDayShare": 0.0,
+      "meanDailyPrecipMm": 6.1,
+      "meanDailySnowMm": 0.0,
+      "meanTminC": 24.9
+    },
+    {
+      "place": "Chennai",
+      "aliases": [
+        "Madras"
+      ],
+      "lat": 13.110721,
+      "lon": 80.2459,
+      "month": 11,
+      "days": 300,
+      "fogDayShare": 0.0,
+      "meanDailyPrecipMm": 11.9,
+      "meanDailySnowMm": 0.0,
+      "meanTminC": 23.9
+    },
+    {
+      "place": "Chennai",
+      "aliases": [
+        "Madras"
+      ],
+      "lat": 13.110721,
+      "lon": 80.2459,
+      "month": 12,
+      "days": 310,
+      "fogDayShare": 0.0,
+      "meanDailyPrecipMm": 5.7,
+      "meanDailySnowMm": 0.0,
+      "meanTminC": 23.0
+    },
+    {
+      "place": "Jaipur",
+      "aliases": [],
+      "lat": 26.889278,
+      "lon": 75.83149,
+      "month": 1,
+      "days": 310,
+      "fogDayShare": 0.0,
+      "meanDailyPrecipMm": 0.4,
+      "meanDailySnowMm": 0.0,
+      "meanTminC": 8.5
+    },
+    {
+      "place": "Jaipur",
+      "aliases": [],
+      "lat": 26.889278,
+      "lon": 75.83149,
+      "month": 2,
+      "days": 283,
+      "fogDayShare": 0.0,
+      "meanDailyPrecipMm": 0.1,
+      "meanDailySnowMm": 0.0,
+      "meanTminC": 12.1
+    },
+    {
+      "place": "Jaipur",
+      "aliases": [],
+      "lat": 26.889278,
+      "lon": 75.83149,
+      "month": 3,
+      "days": 310,
+      "fogDayShare": 0.0,
+      "meanDailyPrecipMm": 0.5,
+      "meanDailySnowMm": 0.0,
+      "meanTminC": 17.1
+    },
+    {
+      "place": "Jaipur",
+      "aliases": [],
+      "lat": 26.889278,
+      "lon": 75.83149,
+      "month": 4,
+      "days": 300,
+      "fogDayShare": 0.0,
+      "meanDailyPrecipMm": 0.2,
+      "meanDailySnowMm": 0.0,
+      "meanTminC": 22.7
+    },
+    {
+      "place": "Jaipur",
+      "aliases": [],
+      "lat": 26.889278,
+      "lon": 75.83149,
+      "month": 5,
+      "days": 310,
+      "fogDayShare": 0.0,
+      "meanDailyPrecipMm": 0.6,
+      "meanDailySnowMm": 0.0,
+      "meanTminC": 26.3
+    },
+    {
+      "place": "Jaipur",
+      "aliases": [],
+      "lat": 26.889278,
+      "lon": 75.83149,
+      "month": 6,
+      "days": 300,
+      "fogDayShare": 0.0,
+      "meanDailyPrecipMm": 2.1,
+      "meanDailySnowMm": 0.0,
+      "meanTminC": 27.9
+    },
+    {
+      "place": "Jaipur",
+      "aliases": [],
+      "lat": 26.889278,
+      "lon": 75.83149,
+      "month": 7,
+      "days": 310,
+      "fogDayShare": 0.0,
+      "meanDailyPrecipMm": 7.0,
+      "meanDailySnowMm": 0.0,
+      "meanTminC": 25.8
+    },
+    {
+      "place": "Jaipur",
+      "aliases": [],
+      "lat": 26.889278,
+      "lon": 75.83149,
+      "month": 8,
+      "days": 310,
+      "fogDayShare": 0.0,
+      "meanDailyPrecipMm": 5.7,
+      "meanDailySnowMm": 0.0,
+      "meanTminC": 24.6
+    },
+    {
+      "place": "Jaipur",
+      "aliases": [],
+      "lat": 26.889278,
+      "lon": 75.83149,
+      "month": 9,
+      "days": 300,
+      "fogDayShare": 0.0,
+      "meanDailyPrecipMm": 2.8,
+      "meanDailySnowMm": 0.0,
+      "meanTminC": 23.8
+    },
+    {
+      "place": "Jaipur",
+      "aliases": [],
+      "lat": 26.889278,
+      "lon": 75.83149,
+      "month": 10,
+      "days": 310,
+      "fogDayShare": 0.0,
+      "meanDailyPrecipMm": 0.5,
+      "meanDailySnowMm": 0.0,
+      "meanTminC": 20.3
+    },
+    {
+      "place": "Jaipur",
+      "aliases": [],
+      "lat": 26.889278,
+      "lon": 75.83149,
+      "month": 11,
+      "days": 300,
+      "fogDayShare": 0.0,
+      "meanDailyPrecipMm": 0.2,
+      "meanDailySnowMm": 0.0,
+      "meanTminC": 15.1
+    },
+    {
+      "place": "Jaipur",
+      "aliases": [],
+      "lat": 26.889278,
+      "lon": 75.83149,
+      "month": 12,
+      "days": 310,
+      "fogDayShare": 0.0,
+      "meanDailyPrecipMm": 0.2,
+      "meanDailySnowMm": 0.0,
+      "meanTminC": 10.0
+    },
+    {
+      "place": "Lucknow",
+      "aliases": [],
+      "lat": 26.81898,
+      "lon": 80.93023,
+      "month": 1,
+      "days": 310,
+      "fogDayShare": 0.0,
+      "meanDailyPrecipMm": 0.8,
+      "meanDailySnowMm": 0.0,
+      "meanTminC": 8.9
+    },
+    {
+      "place": "Lucknow",
+      "aliases": [],
+      "lat": 26.81898,
+      "lon": 80.93023,
+      "month": 2,
+      "days": 283,
+      "fogDayShare": 0.0,
+      "meanDailyPrecipMm": 0.5,
+      "meanDailySnowMm": 0.0,
+      "meanTminC": 12.2
+    },
+    {
+      "place": "Lucknow",
+      "aliases": [],
+      "lat": 26.81898,
+      "lon": 80.93023,
+      "month": 3,
+      "days": 310,
+      "fogDayShare": 0.0,
+      "meanDailyPrecipMm": 0.9,
+      "meanDailySnowMm": 0.0,
+      "meanTminC": 17.1
+    },
+    {
+      "place": "Lucknow",
+      "aliases": [],
+      "lat": 26.81898,
+      "lon": 80.93023,
+      "month": 4,
+      "days": 300,
+      "fogDayShare": 0.0,
+      "meanDailyPrecipMm": 0.4,
+      "meanDailySnowMm": 0.0,
+      "meanTminC": 22.7
+    },
+    {
+      "place": "Lucknow",
+      "aliases": [],
+      "lat": 26.81898,
+      "lon": 80.93023,
+      "month": 5,
+      "days": 310,
+      "fogDayShare": 0.0,
+      "meanDailyPrecipMm": 0.8,
+      "meanDailySnowMm": 0.0,
+      "meanTminC": 25.7
+    },
+    {
+      "place": "Lucknow",
+      "aliases": [],
+      "lat": 26.81898,
+      "lon": 80.93023,
+      "month": 6,
+      "days": 300,
+      "fogDayShare": 0.0,
+      "meanDailyPrecipMm": 3.6,
+      "meanDailySnowMm": 0.0,
+      "meanTminC": 27.9
+    },
+    {
+      "place": "Lucknow",
+      "aliases": [],
+      "lat": 26.81898,
+      "lon": 80.93023,
+      "month": 7,
+      "days": 310,
+      "fogDayShare": 0.0,
+      "meanDailyPrecipMm": 11.3,
+      "meanDailySnowMm": 0.0,
+      "meanTminC": 26.5
+    },
+    {
+      "place": "Lucknow",
+      "aliases": [],
+      "lat": 26.81898,
+      "lon": 80.93023,
+      "month": 8,
+      "days": 310,
+      "fogDayShare": 0.0,
+      "meanDailyPrecipMm": 8.8,
+      "meanDailySnowMm": 0.0,
+      "meanTminC": 26.1
+    },
+    {
+      "place": "Lucknow",
+      "aliases": [],
+      "lat": 26.81898,
+      "lon": 80.93023,
+      "month": 9,
+      "days": 300,
+      "fogDayShare": 0.0,
+      "meanDailyPrecipMm": 6.7,
+      "meanDailySnowMm": 0.0,
+      "meanTminC": 25.2
+    },
+    {
+      "place": "Lucknow",
+      "aliases": [],
+      "lat": 26.81898,
+      "lon": 80.93023,
+      "month": 10,
+      "days": 310,
+      "fogDayShare": 0.0,
+      "meanDailyPrecipMm": 1.2,
+      "meanDailySnowMm": 0.0,
+      "meanTminC": 21.1
+    },
+    {
+      "place": "Lucknow",
+      "aliases": [],
+      "lat": 26.81898,
+      "lon": 80.93023,
+      "month": 11,
+      "days": 300,
+      "fogDayShare": 0.0,
+      "meanDailyPrecipMm": 0.1,
+      "meanDailySnowMm": 0.0,
+      "meanTminC": 15.6
+    },
+    {
+      "place": "Lucknow",
+      "aliases": [],
+      "lat": 26.81898,
+      "lon": 80.93023,
+      "month": 12,
+      "days": 310,
+      "fogDayShare": 0.0,
+      "meanDailyPrecipMm": 0.2,
+      "meanDailySnowMm": 0.0,
+      "meanTminC": 10.6
+    },
+    {
+      "place": "Amritsar",
+      "aliases": [],
+      "lat": 31.669594,
+      "lon": 74.89208,
+      "month": 1,
+      "days": 310,
+      "fogDayShare": 0.0,
+      "meanDailyPrecipMm": 1.8,
+      "meanDailySnowMm": 0.0,
+      "meanTminC": 6.0
+    },
+    {
+      "place": "Amritsar",
+      "aliases": [],
+      "lat": 31.669594,
+      "lon": 74.89208,
+      "month": 2,
+      "days": 283,
+      "fogDayShare": 0.0,
+      "meanDailyPrecipMm": 1.8,
+      "meanDailySnowMm": 0.0,
+      "meanTminC": 8.5
+    },
+    {
+      "place": "Amritsar",
+      "aliases": [],
+      "lat": 31.669594,
+      "lon": 74.89208,
+      "month": 3,
+      "days": 310,
+      "fogDayShare": 0.0,
+      "meanDailyPrecipMm": 2.0,
+      "meanDailySnowMm": 0.0,
+      "meanTminC": 13.2
+    },
+    {
+      "place": "Amritsar",
+      "aliases": [],
+      "lat": 31.669594,
+      "lon": 74.89208,
+      "month": 4,
+      "days": 300,
+      "fogDayShare": 0.0,
+      "meanDailyPrecipMm": 1.1,
+      "meanDailySnowMm": 0.0,
+      "meanTminC": 18.2
+    },
+    {
+      "place": "Amritsar",
+      "aliases": [],
+      "lat": 31.669594,
+      "lon": 74.89208,
+      "month": 5,
+      "days": 310,
+      "fogDayShare": 0.0,
+      "meanDailyPrecipMm": 0.6,
+      "meanDailySnowMm": 0.0,
+      "meanTminC": 22.9
+    },
+    {
+      "place": "Amritsar",
+      "aliases": [],
+      "lat": 31.669594,
+      "lon": 74.89208,
+      "month": 6,
+      "days": 300,
+      "fogDayShare": 0.0,
+      "meanDailyPrecipMm": 1.5,
+      "meanDailySnowMm": 0.0,
+      "meanTminC": 26.1
+    },
+    {
+      "place": "Amritsar",
+      "aliases": [],
+      "lat": 31.669594,
+      "lon": 74.89208,
+      "month": 7,
+      "days": 310,
+      "fogDayShare": 0.0,
+      "meanDailyPrecipMm": 6.3,
+      "meanDailySnowMm": 0.0,
+      "meanTminC": 26.1
+    },
+    {
+      "place": "Amritsar",
+      "aliases": [],
+      "lat": 31.669594,
+      "lon": 74.89208,
+      "month": 8,
+      "days": 310,
+      "fogDayShare": 0.0,
+      "meanDailyPrecipMm": 5.1,
+      "meanDailySnowMm": 0.0,
+      "meanTminC": 25.6
+    },
+    {
+      "place": "Amritsar",
+      "aliases": [],
+      "lat": 31.669594,
+      "lon": 74.89208,
+      "month": 9,
+      "days": 300,
+      "fogDayShare": 0.0,
+      "meanDailyPrecipMm": 2.1,
+      "meanDailySnowMm": 0.0,
+      "meanTminC": 24.0
+    },
+    {
+      "place": "Amritsar",
+      "aliases": [],
+      "lat": 31.669594,
+      "lon": 74.89208,
+      "month": 10,
+      "days": 310,
+      "fogDayShare": 0.0,
+      "meanDailyPrecipMm": 0.7,
+      "meanDailySnowMm": 0.0,
+      "meanTminC": 18.4
+    },
+    {
+      "place": "Amritsar",
+      "aliases": [],
+      "lat": 31.669594,
+      "lon": 74.89208,
+      "month": 11,
+      "days": 300,
+      "fogDayShare": 0.0,
+      "meanDailyPrecipMm": 0.8,
+      "meanDailySnowMm": 0.0,
+      "meanTminC": 12.5
+    },
+    {
+      "place": "Amritsar",
+      "aliases": [],
+      "lat": 31.669594,
+      "lon": 74.89208,
+      "month": 12,
+      "days": 310,
+      "fogDayShare": 0.0,
+      "meanDailyPrecipMm": 0.5,
+      "meanDailySnowMm": 0.0,
+      "meanTminC": 7.1
+    },
+    {
+      "place": "Srinagar",
+      "aliases": [],
+      "lat": 34.059753,
+      "lon": 74.8125,
+      "month": 1,
+      "days": 310,
+      "fogDayShare": 0.0,
+      "meanDailyPrecipMm": 4.5,
+      "meanDailySnowMm": 2.3,
+      "meanTminC": -5.5
+    },
+    {
+      "place": "Srinagar",
+      "aliases": [],
+      "lat": 34.059753,
+      "lon": 74.8125,
+      "month": 2,
+      "days": 283,
+      "fogDayShare": 0.0,
+      "meanDailyPrecipMm": 4.7,
+      "meanDailySnowMm": 1.9,
+      "meanTminC": -3.4
+    },
+    {
+      "place": "Srinagar",
+      "aliases": [],
+      "lat": 34.059753,
+      "lon": 74.8125,
+      "month": 3,
+      "days": 310,
+      "fogDayShare": 0.0,
+      "meanDailyPrecipMm": 6.3,
+      "meanDailySnowMm": 0.9,
+      "meanTminC": 0.7
+    },
+    {
+      "place": "Srinagar",
+      "aliases": [],
+      "lat": 34.059753,
+      "lon": 74.8125,
+      "month": 4,
+      "days": 300,
+      "fogDayShare": 0.0,
+      "meanDailyPrecipMm": 6.7,
+      "meanDailySnowMm": 0.0,
+      "meanTminC": 5.5
+    },
+    {
+      "place": "Srinagar",
+      "aliases": [],
+      "lat": 34.059753,
+      "lon": 74.8125,
+      "month": 5,
+      "days": 310,
+      "fogDayShare": 0.0,
+      "meanDailyPrecipMm": 3.6,
+      "meanDailySnowMm": 0.0,
+      "meanTminC": 9.5
+    },
+    {
+      "place": "Srinagar",
+      "aliases": [],
+      "lat": 34.059753,
+      "lon": 74.8125,
+      "month": 6,
+      "days": 300,
+      "fogDayShare": 0.0,
+      "meanDailyPrecipMm": 2.5,
+      "meanDailySnowMm": 0.0,
+      "meanTminC": 13.6
+    },
+    {
+      "place": "Srinagar",
+      "aliases": [],
+      "lat": 34.059753,
+      "lon": 74.8125,
+      "month": 7,
+      "days": 310,
+      "fogDayShare": 0.0,
+      "meanDailyPrecipMm": 6.5,
+      "meanDailySnowMm": 0.0,
+      "meanTminC": 17.6
+    },
+    {
+      "place": "Srinagar",
+      "aliases": [],
+      "lat": 34.059753,
+      "lon": 74.8125,
+      "month": 8,
+      "days": 310,
+      "fogDayShare": 0.0,
+      "meanDailyPrecipMm": 5.1,
+      "meanDailySnowMm": 0.0,
+      "meanTminC": 17.1
+    },
+    {
+      "place": "Srinagar",
+      "aliases": [],
+      "lat": 34.059753,
+      "lon": 74.8125,
+      "month": 9,
+      "days": 300,
+      "fogDayShare": 0.0,
+      "meanDailyPrecipMm": 1.9,
+      "meanDailySnowMm": 0.0,
+      "meanTminC": 13.9
+    },
+    {
+      "place": "Srinagar",
+      "aliases": [],
+      "lat": 34.059753,
+      "lon": 74.8125,
+      "month": 10,
+      "days": 310,
+      "fogDayShare": 0.0,
+      "meanDailyPrecipMm": 1.8,
+      "meanDailySnowMm": 0.0,
+      "meanTminC": 7.4
+    },
+    {
+      "place": "Srinagar",
+      "aliases": [],
+      "lat": 34.059753,
+      "lon": 74.8125,
+      "month": 11,
+      "days": 300,
+      "fogDayShare": 0.0,
+      "meanDailyPrecipMm": 3.3,
+      "meanDailySnowMm": 0.3,
+      "meanTminC": 1.6
+    },
+    {
+      "place": "Srinagar",
+      "aliases": [],
+      "lat": 34.059753,
+      "lon": 74.8125,
+      "month": 12,
+      "days": 310,
+      "fogDayShare": 0.0,
+      "meanDailyPrecipMm": 2.6,
+      "meanDailySnowMm": 1.1,
+      "meanTminC": -4.7
+    },
+    {
+      "place": "Bengaluru",
+      "aliases": [
+        "Bangalore"
+      ],
+      "lat": 12.970123,
+      "lon": 77.56364,
+      "month": 1,
+      "days": 310,
+      "fogDayShare": 0.0,
+      "meanDailyPrecipMm": 0.4,
+      "meanDailySnowMm": 0.0,
+      "meanTminC": 15.7
+    },
+    {
+      "place": "Bengaluru",
+      "aliases": [
+        "Bangalore"
+      ],
+      "lat": 12.970123,
+      "lon": 77.56364,
+      "month": 2,
+      "days": 283,
+      "fogDayShare": 0.0,
+      "meanDailyPrecipMm": 0.1,
+      "meanDailySnowMm": 0.0,
+      "meanTminC": 16.4
+    },
+    {
+      "place": "Bengaluru",
+      "aliases": [
+        "Bangalore"
+      ],
+      "lat": 12.970123,
+      "lon": 77.56364,
+      "month": 3,
+      "days": 310,
+      "fogDayShare": 0.0,
+      "meanDailyPrecipMm": 0.5,
+      "meanDailySnowMm": 0.0,
+      "meanTminC": 19.1
+    },
+    {
+      "place": "Bengaluru",
+      "aliases": [
+        "Bangalore"
+      ],
+      "lat": 12.970123,
+      "lon": 77.56364,
+      "month": 4,
+      "days": 300,
+      "fogDayShare": 0.0,
+      "meanDailyPrecipMm": 1.1,
+      "meanDailySnowMm": 0.0,
+      "meanTminC": 21.2
+    },
+    {
+      "place": "Bengaluru",
+      "aliases": [
+        "Bangalore"
+      ],
+      "lat": 12.970123,
+      "lon": 77.56364,
+      "month": 5,
+      "days": 310,
+      "fogDayShare": 0.0,
+      "meanDailyPrecipMm": 3.8,
+      "meanDailySnowMm": 0.0,
+      "meanTminC": 21.3
+    },
+    {
+      "place": "Bengaluru",
+      "aliases": [
+        "Bangalore"
+      ],
+      "lat": 12.970123,
+      "lon": 77.56364,
+      "month": 6,
+      "days": 300,
+      "fogDayShare": 0.0,
+      "meanDailyPrecipMm": 4.6,
+      "meanDailySnowMm": 0.0,
+      "meanTminC": 20.3
+    },
+    {
+      "place": "Bengaluru",
+      "aliases": [
+        "Bangalore"
+      ],
+      "lat": 12.970123,
+      "lon": 77.56364,
+      "month": 7,
+      "days": 310,
+      "fogDayShare": 0.0,
+      "meanDailyPrecipMm": 5.3,
+      "meanDailySnowMm": 0.0,
+      "meanTminC": 19.9
+    },
+    {
+      "place": "Bengaluru",
+      "aliases": [
+        "Bangalore"
+      ],
+      "lat": 12.970123,
+      "lon": 77.56364,
+      "month": 8,
+      "days": 310,
+      "fogDayShare": 0.0,
+      "meanDailyPrecipMm": 4.7,
+      "meanDailySnowMm": 0.0,
+      "meanTminC": 19.7
+    },
+    {
+      "place": "Bengaluru",
+      "aliases": [
+        "Bangalore"
+      ],
+      "lat": 12.970123,
+      "lon": 77.56364,
+      "month": 9,
+      "days": 300,
+      "fogDayShare": 0.0,
+      "meanDailyPrecipMm": 4.8,
+      "meanDailySnowMm": 0.0,
+      "meanTminC": 19.4
+    },
+    {
+      "place": "Bengaluru",
+      "aliases": [
+        "Bangalore"
+      ],
+      "lat": 12.970123,
+      "lon": 77.56364,
+      "month": 10,
+      "days": 310,
+      "fogDayShare": 0.0,
+      "meanDailyPrecipMm": 4.6,
+      "meanDailySnowMm": 0.0,
+      "meanTminC": 18.7
+    },
+    {
+      "place": "Bengaluru",
+      "aliases": [
+        "Bangalore"
+      ],
+      "lat": 12.970123,
+      "lon": 77.56364,
+      "month": 11,
+      "days": 300,
+      "fogDayShare": 0.0,
+      "meanDailyPrecipMm": 3.6,
+      "meanDailySnowMm": 0.0,
+      "meanTminC": 18.0
+    },
+    {
+      "place": "Bengaluru",
+      "aliases": [
+        "Bangalore"
+      ],
+      "lat": 12.970123,
+      "lon": 77.56364,
+      "month": 12,
+      "days": 310,
+      "fogDayShare": 0.0,
+      "meanDailyPrecipMm": 1.2,
+      "meanDailySnowMm": 0.0,
+      "meanTminC": 16.7
+    },
+    {
+      "place": "Malda",
+      "aliases": [
+        "Malda Town"
+      ],
+      "lat": 24.99121,
+      "lon": 88.15931,
+      "month": 1,
+      "days": 310,
+      "fogDayShare": 0.0,
+      "meanDailyPrecipMm": 0.3,
+      "meanDailySnowMm": 0.0,
+      "meanTminC": 11.9
+    },
+    {
+      "place": "Malda",
+      "aliases": [
+        "Malda Town"
+      ],
+      "lat": 24.99121,
+      "lon": 88.15931,
+      "month": 2,
+      "days": 283,
+      "fogDayShare": 0.0,
+      "meanDailyPrecipMm": 0.7,
+      "meanDailySnowMm": 0.0,
+      "meanTminC": 14.3
+    },
+    {
+      "place": "Malda",
+      "aliases": [
+        "Malda Town"
+      ],
+      "lat": 24.99121,
+      "lon": 88.15931,
+      "month": 3,
+      "days": 310,
+      "fogDayShare": 0.0,
+      "meanDailyPrecipMm": 0.8,
+      "meanDailySnowMm": 0.0,
+      "meanTminC": 18.7
+    },
+    {
+      "place": "Malda",
+      "aliases": [
+        "Malda Town"
+      ],
+      "lat": 24.99121,
+      "lon": 88.15931,
+      "month": 4,
+      "days": 300,
+      "fogDayShare": 0.0,
+      "meanDailyPrecipMm": 2.3,
+      "meanDailySnowMm": 0.0,
+      "meanTminC": 22.4
+    },
+    {
+      "place": "Malda",
+      "aliases": [
+        "Malda Town"
+      ],
+      "lat": 24.99121,
+      "lon": 88.15931,
+      "month": 5,
+      "days": 310,
+      "fogDayShare": 0.0,
+      "meanDailyPrecipMm": 5.1,
+      "meanDailySnowMm": 0.0,
+      "meanTminC": 24.3
+    },
+    {
+      "place": "Malda",
+      "aliases": [
+        "Malda Town"
+      ],
+      "lat": 24.99121,
+      "lon": 88.15931,
+      "month": 6,
+      "days": 300,
+      "fogDayShare": 0.0,
+      "meanDailyPrecipMm": 8.4,
+      "meanDailySnowMm": 0.0,
+      "meanTminC": 26.2
+    },
+    {
+      "place": "Malda",
+      "aliases": [
+        "Malda Town"
+      ],
+      "lat": 24.99121,
+      "lon": 88.15931,
+      "month": 7,
+      "days": 310,
+      "fogDayShare": 0.0,
+      "meanDailyPrecipMm": 11.2,
+      "meanDailySnowMm": 0.0,
+      "meanTminC": 26.1
+    },
+    {
+      "place": "Malda",
+      "aliases": [
+        "Malda Town"
+      ],
+      "lat": 24.99121,
+      "lon": 88.15931,
+      "month": 8,
+      "days": 310,
+      "fogDayShare": 0.0,
+      "meanDailyPrecipMm": 10.2,
+      "meanDailySnowMm": 0.0,
+      "meanTminC": 26.0
+    },
+    {
+      "place": "Malda",
+      "aliases": [
+        "Malda Town"
+      ],
+      "lat": 24.99121,
+      "lon": 88.15931,
+      "month": 9,
+      "days": 300,
+      "fogDayShare": 0.0,
+      "meanDailyPrecipMm": 10.1,
+      "meanDailySnowMm": 0.0,
+      "meanTminC": 25.5
+    },
+    {
+      "place": "Malda",
+      "aliases": [
+        "Malda Town"
+      ],
+      "lat": 24.99121,
+      "lon": 88.15931,
+      "month": 10,
+      "days": 310,
+      "fogDayShare": 0.0,
+      "meanDailyPrecipMm": 3.7,
+      "meanDailySnowMm": 0.0,
+      "meanTminC": 22.8
+    },
+    {
+      "place": "Malda",
+      "aliases": [
+        "Malda Town"
+      ],
+      "lat": 24.99121,
+      "lon": 88.15931,
+      "month": 11,
+      "days": 300,
+      "fogDayShare": 0.0,
+      "meanDailyPrecipMm": 0.1,
+      "meanDailySnowMm": 0.0,
+      "meanTminC": 17.9
+    },
+    {
+      "place": "Malda",
+      "aliases": [
+        "Malda Town"
+      ],
+      "lat": 24.99121,
+      "lon": 88.15931,
+      "month": 12,
+      "days": 310,
+      "fogDayShare": 0.0,
+      "meanDailyPrecipMm": 0.2,
+      "meanDailySnowMm": 0.0,
+      "meanTminC": 14.1
+    }
+  ]
+}

@@ -1,0 +1,133 @@
+{
+  "id": "noaa-monthly-extreme-min",
+  "source": {
+    "name": "NOAA Global Summary of the Month",
+    "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=global-summary-of-the-month&stations=IN022021900&startDate=2015-01-01&endDate=2024-12-31&dataTypes=TMIN&format=json&units=metric",
+    "checked": "2026-12-18",
+    "station": "IN022021900",
+    "place": "Delhi",
+    "stat": "Mean of each year's monthly minimum temperature in degrees C. That is the coldest reading of the month, not the typical night."
+  },
+  "rows": [
+    {
+      "place": "Delhi",
+      "aliases": [
+        "New Delhi",
+        "Delhi NCR"
+      ],
+      "month": 1,
+      "meanMonthlyExtremeMinC": 6.8,
+      "years": 7
+    },
+    {
+      "place": "Delhi",
+      "aliases": [
+        "New Delhi",
+        "Delhi NCR"
+      ],
+      "month": 2,
+      "meanMonthlyExtremeMinC": 10.6,
+      "years": 9
+    },
+    {
+      "place": "Delhi",
+      "aliases": [
+        "New Delhi",
+        "Delhi NCR"
+      ],
+      "month": 3,
+      "meanMonthlyExtremeMinC": 15.9,
+      "years": 9
+    },
+    {
+      "place": "Delhi",
+      "aliases": [
+        "New Delhi",
+        "Delhi NCR"
+      ],
+      "month": 4,
+      "meanMonthlyExtremeMinC": 20.8,
+      "years": 8
+    },
+    {
+      "place": "Delhi",
+      "aliases": [
+        "New Delhi",
+        "Delhi NCR"
+      ],
+      "month": 5,
+      "meanMonthlyExtremeMinC": 24.6,
+      "years": 8
+    },
+    {
+      "place": "Delhi",
+      "aliases": [
+        "New Delhi",
+        "Delhi NCR"
+      ],
+      "month": 6,
+      "meanMonthlyExtremeMinC": 27.7,
+      "years": 6
+    },
+    {
+      "place": "Delhi",
+      "aliases": [
+        "New Delhi",
+        "Delhi NCR"
+      ],
+      "month": 7,
+      "meanMonthlyExtremeMinC": 26.3,
+      "years": 4
+    },
+    {
+      "place": "Delhi",
+      "aliases": [
+        "New Delhi",
+        "Delhi NCR"
+      ],
+      "month": 8,
+      "meanMonthlyExtremeMinC": 26.4,
+      "years": 7
+    },
+    {
+      "place": "Delhi",
+      "aliases": [
+        "New Delhi",
+        "Delhi NCR"
+      ],
+      "month": 9,
+      "meanMonthlyExtremeMinC": 25.4,
+      "years": 8
+    },
+    {
+      "place": "Delhi",
+      "aliases": [
+        "New Delhi",
+        "Delhi NCR"
+      ],
+      "month": 10,
+      "meanMonthlyExtremeMinC": 19.5,
+      "years": 10
+    },
+    {
+      "place": "Delhi",
+      "aliases": [
+        "New Delhi",
+        "Delhi NCR"
+      ],
+      "month": 11,
+      "meanMonthlyExtremeMinC": 12.8,
+      "years": 9
+    },
+    {
+      "place": "Delhi",
+      "aliases": [
+        "New Delhi",
+        "Delhi NCR"
+      ],
+      "month": 12,
+      "meanMonthlyExtremeMinC": 7.8,
+      "years": 8
+    }
+  ]
+}

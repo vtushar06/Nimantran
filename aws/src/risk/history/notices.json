@@ -1,0 +1,10 @@
+{
+  "id": "railway-notices",
+  "source": {
+    "name": "Indian Railways notices",
+    "url": "https://enquiry.indianrail.gov.in/ntes/",
+    "checked": "2026-12-18",
+    "note": "No cancellation or diversion beyond the fog list was loaded on this date."
+  },
+  "rows": []
+}
